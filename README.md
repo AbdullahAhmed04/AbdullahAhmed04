@@ -9,7 +9,6 @@
 - 🔭 **Currently working on:** Developing the **Huntington Prognosis Framework**, an AI-driven initiative for medical disease prediction and analysis using advanced datasets.
 - 🌱 **Currently learning:** Natural Language Processing (NLP), Computer Vision, Big Data technologies (Spark), and Parallel & Distributed Computing (PDC).
 - 💬 **Ask me about:** Building end-to-end Machine Learning pipelines, Python development, and creating intuitive, interactive interfaces with **Gradio**.
-- ⚡ **Fun fact:** I love single-player story-driven video games and watching football.
 
 ---
 
