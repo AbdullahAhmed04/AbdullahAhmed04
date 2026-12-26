@@ -2,7 +2,6 @@
 <p align="center">
   <b>BSAI Student | AI & Machine Learning Specialist | Computer Vision | Big Data Analytics</b>
 </p>
-
 ---
 
 ### 🚀 About Me
